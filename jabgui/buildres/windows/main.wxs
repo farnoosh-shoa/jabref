@@ -100,6 +100,9 @@
     <Icon Id="JpARPPRODUCTICON" SourceFile="$(var.JpIcon)"/>
     <?endif?>
 
+    <Binary Id="WixUI_Bmp_Banner" SourceFile="JabRefTopBanner.bmp"/>
+    <Binary Id="WixUI_Bmp_Dialog" SourceFile="JabRefDialog.bmp"/>
+
     <UIRef Id="JpUI"/>
 
     <InstallExecuteSequence>
@@ -160,6 +163,5 @@
     <Feature Id="BrowserExtension" Level="1">
       <ComponentRef Id="RegistryJabRefBrowserEntries" />
     </Feature>
-    <WixVariable Id="WixUIBannerBmp" Value="..\..\..\..\..\buildres\windows\JabRefTopBanner.bmp" />
   </Product>
 </Wix>
