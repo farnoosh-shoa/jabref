@@ -186,6 +186,7 @@ javaModulePackaging {
             "--win-shortcut",
             "--win-menu",
             "--win-menu-group", "JabRef",
+            "--icon", "$projectDir/buildres/windows/JabRef.ico",
             "--license-file", "$projectDir/buildres/LICENSE_with_Privacy.md",
             "--file-associations", "$projectDir/buildres/windows/bibtexAssociations.properties"
         )
